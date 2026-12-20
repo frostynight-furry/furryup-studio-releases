@@ -9,7 +9,7 @@ FurryUP Studio 把**开播准备**、**多平台直播互动**、**OBS 舞台合
 | Windows 10 / 11 x64 | **3.8.1 正式版** | [EXE 安装包](https://github.com/frostynight-furry/furryup-studio-releases/releases/download/v3.8.1/FurryUPStudio-Setup-3.8.1.exe) · [版本说明与校验值](https://github.com/frostynight-furry/furryup-studio-releases/releases/tag/v3.8.1) |
 | Android 手机 / 平板（8.0+） | **0.9.1 Beta** | [APK 安装包](https://github.com/frostynight-furry/furryup-studio-releases/releases/download/android-v0.9.1/FurryUP-Studio-Android-0.9.1.apk) · [说明与校验值](https://github.com/frostynight-furry/furryup-studio-releases/releases/tag/android-v0.9.1) |
 
-[尊贵骑士团与连麦 PK 特效](#尊贵骑士团入场与连麦-pk-舞台) · [双栏点歌广播台](#点歌管理与双栏广播台) · [万圣节礼物互动演示](#万圣节礼物互动) · [官方网站](https://furryup.frostynight.top/)
+[尊贵骑士团与连麦 PK 特效](#尊贵骑士团入场与连麦-pk-舞台) · [双栏点歌广播台](#点歌管理与双栏广播台) · [万圣节礼物互动演示](#万圣节礼物互动) · [官方网站](https://furryup.cn/)
 
 ---
 
